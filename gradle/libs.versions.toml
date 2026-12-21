@@ -9,7 +9,7 @@ openapi = "7.28.0"
 retrofit2 = "3.0.0"
 spotless = "8.12.0"
 springDependencyManagement = "1.1.7"
-springboot = "4.2.0"
+springboot = "4.2.1"
 
 [libraries]
 
